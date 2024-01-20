@@ -43,3 +43,18 @@ This can be achieve by performing the long-running tasks asynchronously.
 The various tasks in the demo project have the following durations:
 
 [[/Images/IndividualTaskDurations.png|A screenshot from the demo application, displaying the durations of each individual task]]
+
+# Application Versions
+The different versions of the application are accessed from a menu.  The different versions are:
+
+[[1. Synchronous Version]]
+
+[[2. Asynchronous Versions]]
+
+&nbsp;&nbsp;&nbsp;[[2.1. With Immediate await]]
+
+&nbsp;&nbsp;&nbsp;[[2.2. With Deferred await]]
+
+&nbsp;&nbsp;&nbsp;[[2.3. Adding Task Composition]]
+
+&nbsp;&nbsp;&nbsp;[[2.4. Mixing Immediate And Deferred awaits]]
